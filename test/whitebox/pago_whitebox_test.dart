@@ -10,7 +10,7 @@ import 'package:iventi/features/sales/entities/ReciboEntity.dart';
 import 'package:iventi/features/sales/enums/EstadoVenta.dart';
 import 'package:iventi/features/clients/entities/ClienteEntity.dart';
 
-import '../../../mocks_mocks.dart';
+import '../mocks_mocks.dart';
 
 class _FakeConnection implements Connection {
   final List<String> executed = [];

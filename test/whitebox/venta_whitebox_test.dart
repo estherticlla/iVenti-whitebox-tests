@@ -12,7 +12,7 @@ import 'package:iventi/features/sales/dtos/requests/CrearVentaRequest.dart';
 import 'package:iventi/features/sales/enums/EstadoVenta.dart';
 import 'package:iventi/features/inventory/entities/LoteEntity.dart';
 
-import '../../../mocks_mocks.dart';
+import '../mocks_mocks.dart';
 
 /// Conexion falsa que registra las sentencias ejecutadas por anularVenta y
 /// permite resolver el SELECT id_producto de cada lote.
